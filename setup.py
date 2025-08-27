@@ -37,7 +37,7 @@ setup(
         "scikit-image",
         "wandb",
         "setuptools",
-        "numpy==1.22.4",
+        "numpy==1.26.0",
         "Pillow==9.3.0",
         "pycocotools~=2.0.4",
         "fvcore",
